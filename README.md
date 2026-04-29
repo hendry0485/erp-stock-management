@@ -7,10 +7,10 @@ The company was still manually recording stock movements on physical stock cards
 
 ## What I Built
 For this company, the ERP system handles:
-1. Master Data – the source of truth for items, suppliers, customers, warehouses, and user roles & management
-2. Transactions – Purchase Orders, Purchasing, and Sales
-3. Inventory – stock list, stock mutation, stock adjustments, and stock opname
-4. Reports – Purchasing, Sales, and Stock Adjustment reports, with export capability to spreadsheet format when needed.
+1. **Master Data** – the source of truth for items, suppliers, customers, warehouses, and user roles & management
+2. **Transactions** – Purchase Orders, Purchasing, and Sales
+3. **Inventory** – stock list, stock mutation, stock adjustments, and stock opname
+4. **Reports** – Purchasing, Sales, and Stock Adjustment reports, with export capability to spreadsheet format when needed.
 
 ## Technical Architecture
 - **Backend:** PHP with CodeIgniter 2, MySQL database
